@@ -14,7 +14,7 @@
     "build": "rm -rf build/ && grunt build && babel --no-babelrc --no-comments --compact false build/ -d ./"
   },
   "devDependencies": {
-    "@babel/cli": "^8.0.6",
+    "@babel/cli": "^8.1.5",
     "@babel/core": "^8.0.7",
     "angular": "1.8.3",
     "grunt": "^1.6.3",
